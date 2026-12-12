@@ -1,12 +1,12 @@
 # 🎬 Awesome Coding Agent Video Tools
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-32-blue.svg)](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-34-blue.svg)](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools)
 
 A curated list of coding agent video tools and AI video agent skills - render engines, video skills and editing agents that let Claude Code, Codex and Cursor make and edit videos.
 
 ## Why This List
 
-Coding agents can now write, render and edit video: HTML or React becomes an MP4, a topic becomes a narrated explainer, and a long recording becomes short clips. This list keeps it simple: 32 AI video agent skills and tools that help Claude Code, Codex, Cursor and other coding agents make real videos, from video-as-code render engines to editing agents and caption tools. It focuses on agent-made video, not text-to-video models. Each entry is one line: name, what it does, and link.
+Coding agents can now write, render and edit video: HTML or React becomes an MP4, a topic becomes a narrated explainer, and a long recording becomes short clips. This list keeps it simple: 34 AI video agent skills and tools that help Claude Code, Codex, Cursor and other coding agents make real videos, from video-as-code render engines to editing agents and caption tools. It focuses on agent-made video, not text-to-video models. Each entry is one line: name, what it does, and link.
 
 ## Contents
 
@@ -40,6 +40,7 @@ Coding agents can now write, render and edit video: HTML or React becomes an MP4
 | [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | Local FFmpeg video editor for Claude Code, with captioning, effects and audio tools. |
 | [Motion Design Skill](https://github.com/LottieFiles/motion-design-skill) | Timing, easing, choreography and motion principles for agents, grounded in real animation tools. |
 | [true-story-video](https://github.com/EH-bitcoin/true-story-video) | MIT agent skill that turns primary sources into short documentaries, with a playable example and a local FFmpeg reviewer. |
+| [topic-to-video](https://github.com/addsumtech/topic-to-video) | Claude Code and Codex skill that researches a topic and builds a narrated explainer film in code, rendered locally with captions. |
 
 ## Editing and Production Agents
 
@@ -60,6 +61,7 @@ Coding agents can now write, render and edit video: HTML or React becomes an MP4
 | [BashCut](https://github.com/dongnguyenvie/BashCut) | Free native macOS video editor that Claude Code and Codex drive through its CLI or MCP server, with layered timeline and captions. |
 | [Open Capture](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/plugins/open-capture) | Open-source plugin that lets Claude Code, Codex, Cursor and MCP agents record an app, edit a demo or before-and-after video, and draft it for a pull request. |
 | [Kinocut](https://github.com/KyaniteLabs/kinocut) | Local guardrailed video-editing MCP server for AI agents, with typed FFmpeg tools, quality gates and a CLI. |
+| [Sidekick Hero](https://www.sidekickhero.co/video-tool) | Free MCP tool that lets Claude Code, Codex and Cursor record app demo videos with captions and zooms. |
 
 ## Motion, Effects and Export
 
