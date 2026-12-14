@@ -2,9 +2,9 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-36-blue.svg)](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools)
 
-A curated list of coding agent video tools and AI video agent skills - render engines, video skills and editing agents that let Claude Code, Codex and Cursor make and edit videos.
+AI coding agent video tools: 36 curated tools and AI video agent skills - render engines, video skills and editing agents that let Claude Code, Codex and Cursor make and edit videos. For developers and creators who want an agent to produce real video; every entry is verified before listing.
 
-## Why This List
+## Why This List - AI Video Agent Skills and Tools
 
 Coding agents can now write, render and edit video: HTML or React becomes an MP4, a topic becomes a narrated explainer, and a long recording becomes short clips. This list keeps it simple: 36 AI video agent skills and tools that help Claude Code, Codex, Cursor and other coding agents make real videos, from video-as-code render engines to editing agents and caption tools. It focuses on agent-made video, not text-to-video models. Each entry is one line: name, what it does, and link.
 
@@ -14,6 +14,7 @@ Coding agents can now write, render and edit video: HTML or React becomes an MP4
 - Agent Video Skills
 - Editing and Production Agents
 - Motion, Effects and Export
+- Related Lists
 - Contributing
 - License
 
@@ -74,6 +75,19 @@ Coding agents can now write, render and edit video: HTML or React becomes an MP4
 | [LottieFiles](https://lottiefiles.com/) | Lottie animation platform with free motion assets and agent-ready animation tools. |
 | [Rive](https://rive.app/) | Interactive animation tool for creating real-time motion graphics and animated UI. |
 | [Blender](https://www.blender.org/) | Free open-source 3D suite for modelling, animation and video editing. |
+
+## Related Lists
+
+- [awesome-claude-code-agent-skills](https://github.com/amardeeplakshkar/awesome-claude-code-agent-skills) - Claude Code agent skills
+- [awesome-remote-coding-agents](https://github.com/amardeeplakshkar/awesome-remote-coding-agents) - remote coding agents
+- [awesome-cursor-coding-plugins](https://github.com/amardeeplakshkar/awesome-cursor-coding-plugins) - Cursor coding plugins
+- [awesome-ai-agents](https://github.com/amardeeplakshkar/awesome-ai-agents) - AI agents and agent frameworks
+- [awesome-free-llm-apis](https://github.com/amardeeplakshkar/awesome-free-llm-apis) - best free LLM APIs with no credit card required
+- [awesome-free-dev-tools](https://github.com/amardeeplakshkar/awesome-free-dev-tools) - free dev tools
+- [awesome-ai-image-editing-tools](https://github.com/amardeeplakshkar/awesome-ai-image-editing-tools) - AI image editing tools
+- [awesome-ai-diagram-tools](https://github.com/amardeeplakshkar/awesome-ai-diagram-tools) - AI diagram tools
+- [awesome-agent-browser-tools](https://github.com/amardeeplakshkar/awesome-agent-browser-tools) - browser tools for AI agents
+- [awesome-generative-ui-for-agents](https://github.com/amardeeplakshkar/awesome-generative-ui-for-agents) - generative UI for agents
 
 ## Contributing
 
