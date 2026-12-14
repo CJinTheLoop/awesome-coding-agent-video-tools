@@ -65,6 +65,7 @@ Coding agents can now write, render and edit video: HTML or React becomes an MP4
 | [Sidekick Hero](https://www.sidekickhero.co/video-tool) | Free MCP tool that lets Claude Code, Codex and Cursor record app demo videos with captions and zooms. |
 | [OpenVibeCut](https://openvibecut.com/blog/introducing-openvibecut) | Free open-source local video editor where Claude Code, Codex and other coding agents cut, caption and animate on an editable timeline. |
 | [Hera](https://docs.hera.video/mcp-server) | Motion graphics canvas with an MCP server so Claude Code, Codex and Cursor can make launch videos, ads and social posts. |
+| [Hookcut](https://github.com/CancelYourSaas/hookcut-mcp) | Free MIT MCP server that turns long videos into branded, captioned vertical shorts, with your AI picking the moments. |
 
 ## Motion, Effects and Export
 
